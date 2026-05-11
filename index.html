@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="XHSH Industry Co. Ltd - Professional bathroom cabinet manufacturer offering high-quality bathroom vanities, wall-hung cabinets, and mirror cabinets.">
+  <meta name="keywords" content="XHSH, bathroom cabinet, bathroom vanity, wall-hung cabinet, mirror cabinet, bathroom furniture">
+  <title>XHSH Industry Co. Ltd - Professional Bathroom Cabinet Manufacturer</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-top">
+      <div class="container header-top-content">
+        <div class="header-contact">
+          <span><i class="fas fa-envelope"></i> <a href="mailto:jx-xinhang@foxmail.com">jx-xinhang@foxmail.com</a></span>
+          <span><i class="fas fa-phone"></i> <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank">+86 199-7198-1794</a></span>
+        </div>
+        <div class="header-social">
+          <a href="https://www.facebook.com/jxxinhang/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="header-main">
+      <div class="container header-main-content">
+        <a href="index.html" class="logo">XHSH <span>Industry</span></a>
+        
+        <nav>
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <!-- Language Selector -->
+          <div class="language-selector">
+            <button class="language-btn" onclick="toggleLanguageDropdown()">
+              <i class="fas fa-globe"></i>
+              <span>EN</span>
+              <i class="fas fa-chevron-down"></i>
+            </button>
+            <div class="language-dropdown">
+              <a href="#" onclick="translatePage('en')">🇬🇧 English</a>
+              <a href="#" onclick="translatePage('es')">🇪🇸 Español</a>
+              <a href="#" onclick="translatePage('it')">🇮🇹 Italiano</a>
+              <a href="#" onclick="translatePage('fr')">🇫🇷 Français</a>
+              <a href="#" onclick="translatePage('de')">🇩🇪 Deutsch</a>
+              <a href="#" onclick="translatePage('ar')">🇸🇦 العربية</a>
+            </div>
+          </div>
+
+          <button class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Top Banner Slider -->
+  <section class="top-banner-slider">
+    <div class="banner-slider-container">
+      <!-- Banner Slide 1 -->
+      <div class="banner-slide active">
+        <div class="banner-slide-content">
+          <div class="banner-text">
+            <span class="banner-highlight">🎁 Special Offer</span>
+            <span class="banner-title">Transform Your Bathroom Today</span>
+            <span class="banner-desc">Free shipping on orders over $500 | Premium quality guaranteed</span>
+          </div>
+          <a href="https://jxxinhang.aliexpress.com/store/1102028730/pages/all-items.html" target="_blank" class="banner-btn">
+            Shop Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Banner Slide 2 -->
+      <div class="banner-slide">
+        <div class="banner-slide-content">
+          <div class="banner-text">
+            <span class="banner-highlight">🏭 Factory Direct</span>
+            <span class="banner-title">Custom Bathroom Cabinets Available</span>
+            <span class="banner-desc">OEM/ODM services | Competitive wholesale pricing | Contact us for details</span>
+          </div>
+          <a href="contact.html" class="banner-btn">
+            Get Quote <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Banner Navigation -->
+      <button class="banner-nav banner-prev" onclick="changeBannerSlide(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="banner-nav banner-next" onclick="changeBannerSlide(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+
+  <!-- Hero Slider Section -->
+  <section class="hero-slider">
+    <div class="slider-container">
+      <!-- Slide 1 -->
+      <div class="slide active" style="background: linear-gradient(135deg, rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.75)), url('https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=1920') center/cover no-repeat;">
+        <div class="slide-content">
+          <h1>Premium Bathroom Cabinets & Vanities</h1>
+          <p>Transform your bathroom with our high-quality, beautifully crafted cabinets. Modern designs, exceptional durability, worldwide shipping.</p>
+          <div class="hero-buttons">
+            <a href="products.html" class="btn btn-primary">
+              <i class="fas fa-th-large"></i> Explore Products
+            </a>
+            <a href="contact.html" class="btn btn-outline">
+              <i class="fas fa-envelope"></i> Get a Quote
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slide 2 -->
+      <div class="slide" style="background: linear-gradient(135deg, rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.75)), url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=1920') center/cover no-repeat;">
+        <div class="slide-content">
+          <h1>Modern Wall-Hung Solutions</h1>
+          <p>Space-saving wall-mounted cabinets perfect for contemporary bathrooms. Elegant designs with premium materials and finishes.</p>
+          <div class="hero-buttons">
+            <a href="https://jxxinhang.aliexpress.com/store/1102028730/pages/all-items.html" target="_blank" class="btn btn-primary">
+              <i class="fas fa-shopping-cart"></i> Shop Now
+            </a>
+            <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank" class="btn btn-outline">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slide 3 -->
+      <div class="slide" style="background: linear-gradient(135deg, rgba(26, 26, 26, 0.85), rgba(26, 26, 26, 0.75)), url('https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=1920') center/cover no-repeat;">
+        <div class="slide-content">
+          <h1>Custom Manufacturing</h1>
+          <p>We offer flexible customization options to meet your specific requirements. From dimensions to finishes, we bring your vision to life.</p>
+          <div class="hero-buttons">
+            <a href="contact.html" class="btn btn-primary">
+              <i class="fas fa-paper-plane"></i> Request Quote
+            </a>
+            <a href="about.html" class="btn btn-outline">
+              <i class="fas fa-info-circle"></i> Learn More
+            </a>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Slider Navigation -->
+      <button class="slider-nav slider-prev" onclick="changeSlide(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="slider-nav slider-next" onclick="changeSlide(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+      
+      <!-- Slider Dots -->
+      <div class="slider-dots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Categories Section -->
+  <section class="categories-section" style="padding: 60px 0; background: var(--gray-100);">
+    <div class="container">
+      <div class="categories-grid">
+        <a href="products.html?category=bathroom-vanities" class="category-card">
+          <i class="fas fa-sink" style="font-size: 32px; color: var(--secondary-color); margin-bottom: 12px;"></i>
+          <h3 style="font-size: 16px; font-weight: 600;">Bathroom Vanities</h3>
+        </a>
+        <a href="products.html?category=wall-hung-cabinets" class="category-card">
+          <i class="fas fa-door-open" style="font-size: 32px; color: var(--secondary-color); margin-bottom: 12px;"></i>
+          <h3 style="font-size: 16px; font-weight: 600;">Wall Hung Cabinets</h3>
+        </a>
+        <a href="products.html?category=floor-standing-cabinets" class="category-card">
+          <i class="fas fa-archive" style="font-size: 32px; color: var(--secondary-color); margin-bottom: 12px;"></i>
+          <h3 style="font-size: 16px; font-weight: 600;">Floor Standing</h3>
+        </a>
+        <a href="products.html?category=mirror-cabinets" class="category-card">
+          <i class="fas fa-border-all" style="font-size: 32px; color: var(--secondary-color); margin-bottom: 12px;"></i>
+          <h3 style="font-size: 16px; font-weight: 600;">Mirror Cabinets</h3>
+        </a>
+        <a href="products.html" class="category-card">
+          <i class="fas fa-th" style="font-size: 32px; color: var(--secondary-color); margin-bottom: 12px;"></i>
+          <h3 style="font-size: 16px; font-weight: 600;">All Products</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>About XHSH Industry</h2>
+        <p>Your trusted partner in premium bathroom furniture manufacturing</p>
+      </div>
+      
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=800" alt="XHSH Factory" onerror="this.src='https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=800'">
+        </div>
+        <div class="about-content">
+          <h3>Leading Bathroom Cabinet Manufacturer</h3>
+          <p>XHSH Industry Co. Ltd is a professional manufacturer specializing in high-quality bathroom cabinets, vanities, and bathroom furniture. With years of experience in the industry, we have established ourselves as a trusted supplier for customers worldwide.</p>
+          <p>Our state-of-the-art manufacturing facility combines advanced technology with skilled craftsmanship to produce bathroom cabinets that meet international quality standards.</p>
+          <p>Committed to innovation and quality, we continuously improve our products and services to exceed customer expectations.</p>
+          <a href="about.html" class="btn btn-primary" style="margin-top: 24px;">
+            Learn More <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose XHSH</h2>
+        <p>Quality, reliability, and customer satisfaction are our core values</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-gem"></i>
+          </div>
+          <h3>Premium Quality</h3>
+          <p>All products undergo strict quality control to ensure durability and excellence</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-cogs"></i>
+          </div>
+          <h3>Advanced Manufacturing</h3>
+          <p>Modern production facilities with the latest technology and skilled craftsmen</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-pencil-ruler"></i>
+          </div>
+          <h3>Custom Designs</h3>
+          <p>Flexible customization options to meet your specific requirements</p>
+        </div>
+        
+        <div class="feature-card">
+          <div class="feature-icon">
+            <i class="fas fa-globe-americas"></i>
+          </div>
+          <h3>Global Shipping</h3>
+          <p>Reliable worldwide shipping with secure packaging and timely delivery</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-title">
+        <h2>Featured Products</h2>
+        <p>Explore our best-selling bathroom cabinets and vanities</p>
+      </div>
+      
+      <div class="products-grid" id="featured-products">
+        <!-- Products will be loaded dynamically -->
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600" alt="Modern Bathroom Vanity">
+            <span class="product-badge">Best Seller</span>
+            <div class="product-overlay">
+              <a href="products.html" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Bathroom Vanities</span>
+            <h3>Modern Wall-Hung Vanity</h3>
+            <p>Premium quality wall-mounted bathroom vanity with soft-close drawers</p>
+            <div class="product-price">Contact for Price</div>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600" alt="Floor Standing Cabinet">
+            <span class="product-badge">New</span>
+            <div class="product-overlay">
+              <a href="products.html" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Floor Standing</span>
+            <h3>Classic Floor Cabinet</h3>
+            <p>Elegant floor-standing cabinet with ample storage space</p>
+            <div class="product-price">Contact for Price</div>
+          </div>
+        </div>
+        
+        <div class="product-card">
+          <div class="product-image">
+            <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600" alt="Mirror Cabinet">
+            <div class="product-overlay">
+              <a href="products.html" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-category">Mirror Cabinets</span>
+            <h3>LED Mirror Cabinet</h3>
+            <p>Modern mirror cabinet with integrated LED lighting</p>
+            <div class="product-price">Contact for Price</div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="text-center" style="margin-top: 48px;">
+        <a href="products.html" class="btn btn-primary">
+          View All Products <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="about-stats">
+        <div class="stat-item">
+          <span class="stat-number" data-target="15">15+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="500">500+</span>
+          <span class="stat-label">Products</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="50">50+</span>
+          <span class="stat-label">Countries Served</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-number" data-target="1000">1000+</span>
+          <span class="stat-label">Happy Customers</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta">
+    <div class="container">
+      <h2>Ready to Start Your Project?</h2>
+      <p>Contact us today for inquiries, quotes, or to discuss your requirements</p>
+      <div class="hero-buttons">
+        <a href="contact.html" class="btn btn-primary">
+          <i class="fas fa-paper-plane"></i> Get a Quote
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank" class="btn btn-outline">
+          <i class="fab fa-whatsapp"></i> WhatsApp Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>XHSH Industry Co. Ltd</h4>
+          <p>Professional bathroom cabinet manufacturer offering high-quality bathroom vanities, wall-hung cabinets, and mirror cabinets for modern homes and commercial projects.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/jxxinhang/" target="_blank" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Products</h4>
+          <ul>
+            <li><a href="products.html?category=bathroom-vanities">Bathroom Vanities</a></li>
+            <li><a href="products.html?category=wall-hung-cabinets">Wall Hung Cabinets</a></li>
+            <li><a href="products.html?category=floor-standing-cabinets">Floor Standing Cabinets</a></li>
+            <li><a href="products.html?category=mirror-cabinets">Mirror Cabinets</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <p><i class="fas fa-envelope"></i> <a href="mailto:jx-xinhang@foxmail.com">jx-xinhang@foxmail.com</a></p>
+          <p><i class="fas fa-phone"></i> <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank">+86 199-7198-1794</a></p>
+          <p><i class="fab fa-facebook"></i> <a href="https://www.facebook.com/jxxinhang/" target="_blank">Facebook</a></p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>Copyright © XHSH Industry Co. Ltd All Rights Reserved</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Floating Button -->
+  <div class="whatsapp-float">
+    <a href="https://api.whatsapp.com/send?phone=008619971981794" target="_blank" class="whatsapp-btn">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+      <span>Chat with us</span>
+    </a>
+  </div>
+
+  <!-- Google Translate Element (Hidden) -->
+  <div id="google_translate_element" style="display:none;"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
